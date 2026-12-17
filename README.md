@@ -13,7 +13,7 @@ A perfect 5.0 from 65 reviews and no menu, prices or hours anywhere outside Maps
 | Full menu and prices | The truck's posted menu (Google Maps photo) |
 | Logo (est. 2024) | Google listing |
 | Tamales by the dozen | **Guess** from a review; not on the menu |
-| Food photos | **Still to add**: Chrome went offline before they were pulled |
+| Photos | Google Maps customer photos |
 
 Look: Lilita One + Work Sans, chalkboard with papel picado colors.
 
